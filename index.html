@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="keywords" content="Навроцький, Максим, HTML5, JavaScript">
+    <meta name="description" content="Лабораторна робота №4 з JS.">
+    <title>Навроцький М.С. | Група №XX (ЛР №4)</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h1>Лабораторна робота №4: Доступ до об'єктів і сценаріїв</h1>
+
+<h2>Навроцький Максим Сергійович</h2>
+
+<p>
+    Народився <strong>03 лютого 2006 року</strong> у прекрасному місті <strong>Фастів</strong>, Україна.
+</p>
+
+<p>
+    Освіта: Середню освіту здобув у Спеціалізованій школі №123 м. Києва. Наразі навчаюся у <strong>Національному технічному університеті України «КПІ ім. Ігоря Сікорського»</strong> на факультеті Інформатики.
+</p>
+
+<hr>
+
+<h3>Мої Хобі</h3>
+
+<ul id="target-element-1">
+    <li>Гра на гітарі.</li>
+    <li>Піший туризм.</li>
+    <li>Програмування.</li>
+</ul>
+
+<hr>
+
+<h3>Мої Улюблені Фільми</h3>
+
+<ol id="target-element-2">
+    <li>"Трансформери 1"</li>
+    <li>"Трансформери 2"</li>
+    <li>"Трансформери 3"</li>
+</ol>
+
+<hr>
+
+<h3>Улюблене місто: Фастів</h3>
+<p>
+    <strong>Фастів</strong> — моє рідне, затишне, історичне місто.
+</p>
+
+<div id="image-container">
+    <a href="https://fastiv-rada.gov.ua/wp-content/uploads/2018/07/Fastiv-1200x441-optimized.jpg" target="_blank">
+        <img id="main-image" src="https://fastiv-rada.gov.ua/wp-content/uploads/2018/07/Fastiv-1200x441-optimized.jpg" alt="Краєвид Фастова" width="600">
+    </a>
+</div>
+
+<div class="controls">
+    <h3>Керування зображенням</h3>
+    <button onclick="addImage()">Додати</button>
+    <button onclick="zoomImage(1.2)">Збільшити</button>
+    <button onclick="zoomImage(0.8)">Зменшити</button>
+    <button onclick="removeImage()">Видалити</button>
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
